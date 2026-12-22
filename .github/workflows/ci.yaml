@@ -33,7 +33,7 @@ jobs:
       - name: Run baton-procore
         run: ./baton-procore
       - name: Test Account Provisioning
-        uses: ConductorOne/github-workflows/actions/account-provisioning@v3
+        uses: ConductorOne/github-workflows/actions/account-provisioning@v4
         with:
           connector: ./baton-procore
           account-email: "test-${{ github.run_id }}@test.com"
